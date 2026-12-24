@@ -144,6 +144,8 @@ jobs:
         if: github.ref_name == 'master' && steps.alpha-check.outputs.alpha_newer != 'yes'
         uses: JamesIves/github-pages-deploy-action@v4
         with:
+            git-config-name: SpookyServicesBot
+            git-config-email: 147357062+SpookyServicesBot@users.noreply.github.com
             target-folder: alpha/
             folder: build
             commit-message: "Update resources from ${{ github.run_number }}:${{ github.run_attempt }}"
